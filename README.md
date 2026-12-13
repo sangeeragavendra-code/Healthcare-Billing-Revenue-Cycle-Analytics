@@ -1,6 +1,6 @@
 **Healthcare-Billing-Revenue-Cycle-Analytics**
 
-        An interactive Excel dashboard project focused on analyzing healthcare billing data, claim amounts, insurance approvals, denied claims, and outstanding payments using Pivot Tables, Pivot Charts, Slicers, and data cleaning techniques.
+An interactive Excel dashboard project focused on analyzing healthcare billing data, claim amounts, insurance approvals, denied claims, and outstanding payments using Pivot Tables, Pivot Charts, Slicers, and data cleaning techniques.
         
 **Excel Project File:**
  https://drive.google.com/file/d/1z7F0GP6MnoVoZMZN9lwAl__fku64LSLK/view?usp=sharing.
